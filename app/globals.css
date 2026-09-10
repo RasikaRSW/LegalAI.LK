@@ -193,3 +193,123 @@
     background-clip: text;
   }
 }
+
+/* ===== LANGUAGE SELECTOR OVERLAY ===== */
+.language-selector-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  background: #0a0f1e;
+  overflow: hidden;
+  animation: langOverlayIn 0.4s ease-out;
+}
+
+.language-selector-overlay.lang-exit {
+  animation: langOverlayOut 0.5s ease-in forwards;
+}
+
+/* Floating background orbs */
+.lang-bg-orb {
+  position: absolute;
+  border-radius: 50%;
+  filter: blur(80px);
+  opacity: 0.4;
+  pointer-events: none;
+}
+
+.lang-bg-orb-1 {
+  width: 500px;
+  height: 500px;
+  background: radial-gradient(circle, rgba(212, 168, 67, 0.15), transparent 70%);
+  top: -10%;
+  left: -10%;
+  animation: orbFloat1 12s ease-in-out infinite;
+}
+
+.lang-bg-orb-2 {
+  width: 400px;
+  height: 400px;
+  background: radial-gradient(circle, rgba(100, 130, 200, 0.1), transparent 70%);
+  bottom: -15%;
+  right: -10%;
+  animation: orbFloat2 15s ease-in-out infinite;
+}
+
+.lang-bg-orb-3 {
+  width: 300px;
+  height: 300px;
+  background: radial-gradient(circle, rgba(212, 168, 67, 0.08), transparent 70%);
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  animation: orbFloat3 10s ease-in-out infinite;
+}
+
+/* Language selection cards */
+.lang-card {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 1.25rem 1.5rem;
+  border-radius: 1rem;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  background: rgba(30, 41, 59, 0.5);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  cursor: pointer;
+  transition: all 0.3s ease;
+  text-align: left;
+}
+
+.lang-card:hover {
+  border-color: rgba(212, 168, 67, 0.3);
+  background: rgba(30, 41, 59, 0.7);
+  transform: translateY(-3px);
+  box-shadow: 0 12px 40px rgba(212, 168, 67, 0.12);
+}
+
+.lang-card:active {
+  transform: translateY(-1px);
+}
+
+.lang-card-flag {
+  font-size: 2rem;
+  line-height: 1;
+  flex-shrink: 0;
+}
+
+/* Overlay animations */
+@keyframes langOverlayIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes langOverlayOut {
+  from {
+    opacity: 1;
+  }
+  to {
+    opacity: 0;
+  }
+}
+
+@keyframes orbFloat1 {
+  0%, 100% { transform: translate(0, 0); }
+  33% { transform: translate(30px, 20px); }
+  66% { transform: translate(-20px, 30px); }
+}
+
+@keyframes orbFloat2 {
+  0%, 100% { transform: translate(0, 0); }
+  33% { transform: translate(-25px, -15px); }
+  66% { transform: translate(15px, -25px); }
+}
+
+@keyframes orbFloat3 {
+  0%, 100% { transform: translate(-50%, -50%) scale(1); }
+  50% { transform: translate(-50%, -50%) scale(1.2); }
+}

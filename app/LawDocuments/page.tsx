@@ -3,10 +3,10 @@
 import React, { useState } from "react";
 import Header from "../../components/Header.tsx";
 import { Language, t } from "@/utils/i18n";
+import { useLanguage } from "@/utils/LanguageContext";
 
 export default function LawDocuments() {
-  const [lang, setLang] = useState<Language>("en");
-  const toggleLang = () => setLang((prev: Language) => (prev === "en" ? "si" : "en"));
+  const { lang, toggleLang } = useLanguage();
 
   const documents = [
     {

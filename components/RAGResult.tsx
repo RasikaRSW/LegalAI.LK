@@ -10,19 +10,18 @@ import GenResult from "./GenResult.tsx";
 import References from "./References.tsx";
 import Header from "./Header.tsx";
 import { Language, t } from "@/utils/i18n";
+import { useLanguage } from "@/utils/LanguageContext";
 
 export default function RAGResult() {
   const [searchTerm, setSearchTerm] = useState("");
   const [search, setSearch] = useState(false);
   const [loading, setLoading] = useState(false);
-  const [lang, setLang] = useState<Language>("en");
+  const { lang, toggleLang } = useLanguage();
   const [searchResponse, setSearchResponse] = useState<
     GenerativeReturn<Wiki, undefined, undefined> | null
   >(null);
 
   const [isPending, startTransition] = useTransition();
-
-  const toggleLang = () => setLang((prev) => (prev === "en" ? "si" : "en"));
 
   const handleSubmit = async () => {
     setSearch(false);

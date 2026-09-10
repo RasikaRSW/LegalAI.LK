@@ -9,18 +9,18 @@ import { Wiki } from "../../types.ts";
 import VectorSearchResult from "../../components/VectorSearchResult.tsx";
 import Header from "../../components/Header.tsx";
 import { Language, t } from "@/utils/i18n";
+import { useLanguage } from "@/utils/LanguageContext";
 
 export default function VectorSearchPage() {
   const [searchTerm, setSearchTerm] = useState("");
   const [search, setSearch] = useState(false);
   const [loading, setLoading] = useState(false);
-  const [lang, setLang] = useState<Language>("en");
+  const { lang, toggleLang } = useLanguage();
   const [searchResponse, setSearchResponse] = useState<
     WeaviateReturn<Wiki, undefined> | null
   >(null);
 
   const [isPending, startTransition] = useTransition();
-  const toggleLang = () => setLang((prev) => (prev === "en" ? "si" : "en"));
 
   const handleSubmit = async () => {
     setSearch(false);
