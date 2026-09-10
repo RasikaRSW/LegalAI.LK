@@ -129,51 +129,7 @@ The app will be available at **[http://localhost:3004](http://localhost:3004)**.
 
 ---
 
-## 📁 Project Structure
 
-```
-LegalAI.LK/
-├── app/
-│   ├── globals.css           # Design system (glassmorphism, gold accents, animations)
-│   ├── layout.tsx            # Root layout with metadata & Inter font
-│   ├── page.tsx              # Home page — RAG-powered legal Q&A
-│   ├── VS/
-│   │   └── page.tsx          # Legal Doc Search — vector similarity search
-│   └── LawDocuments/
-│       └── page.tsx          # Document library — browse & download PDFs
-├── components/
-│   ├── Header.tsx            # Sticky nav bar with bilingual toggle
-│   ├── RAGResult.tsx         # Main Q&A interface (search + AI response)
-│   ├── GenResult.tsx         # Rendered AI-generated answer (Markdown)
-│   ├── References.tsx        # Source citations panel
-│   ├── VectorSearchResult.tsx# Vector search result cards
-│   ├── SearchResult.tsx      # Search result display
-│   ├── Loading.tsx           # Animated loading state
-│   ├── Cover.tsx             # Cover component
-│   ├── Container.tsx         # Layout container
-│   ├── Grid.tsx              # Grid layout
-│   └── InputCover.tsx        # Input wrapper
-├── utils/
-│   ├── actions.ts            # Server actions — vectorSearch() & RAG()
-│   ├── i18n.ts               # Bilingual translations (EN / SI)
-│   ├── import.ts             # Create collection & import data to Weaviate
-│   ├── rebuild-collection.ts # Drop + recreate + re-import pipeline
-│   ├── check-schema.ts       # Weaviate schema inspection utility
-│   ├── LegalLKDataRAG.jsonp  # Full legal dataset (JSONL format)
-│   └── LegalLKDataRAGExample.jsonp  # Sample data (7 entries)
-├── public/
-│   ├── legallk-logo.png      # App logo
-│   ├── 08-2009_E.pdf         # Legal document (English)
-│   └── 08-2009_S.pdf         # Legal document (Sinhala)
-├── __tests__/                # Jest unit tests
-├── types.ts                  # TypeScript type definitions
-├── tailwind.config.js        # Tailwind CSS configuration
-├── tsconfig.json             # TypeScript configuration
-├── jest.config.mjs           # Jest test configuration
-└── package.json
-```
-
----
 
 ## 📖 Usage
 
@@ -197,17 +153,6 @@ Browse and download original Sri Lankan legal PDF documents in English and Sinha
 
 ---
 
-## 🧪 Running Tests
-
-```bash
-# Run all tests
-npm test
-
-# Run tests in watch mode
-npm run test:watch
-```
-
----
 
 ## 📝 Data Format
 
