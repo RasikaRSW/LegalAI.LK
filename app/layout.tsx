@@ -9,7 +9,7 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
-  title: "LegalLK.AI — Sri Lankan Legal Intelligence | නීති LK",
+  title: "LegalAI.LK — Sri Lankan Legal Intelligence | නීති LK",
   description:
     "Get instant, citation-backed answers to your Sri Lankan legal questions in English and Sinhala. Powered by AI, grounded in Sri Lankan law.",
   keywords: ["Sri Lanka", "legal", "AI", "law", "Sinhala", "English", "legal advice", "නීතිය"],

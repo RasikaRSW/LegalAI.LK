@@ -21,7 +21,7 @@ export default function Header({
             <div className="relative w-8 h-8">
               <Image
                 src="/legallk-logo.png"
-                alt="LegalLK.AI"
+                alt="LegalAI.LK"
                 width={32}
                 height={32}
                 className="rounded-lg"
@@ -29,9 +29,9 @@ export default function Header({
             </div>
             <div className="flex items-baseline gap-1">
               <span className="text-lg font-bold text-white tracking-tight">
-                Legal<span className="text-gradient-gold">LK</span>
+                Legal<span className="text-gradient-gold">AI</span>
               </span>
-              <span className="text-xs font-semibold text-gold-400">.AI</span>
+              <span className="text-xs font-semibold text-gold-400">.LK</span>
             </div>
           </Link>
 

@@ -16,7 +16,7 @@ describe('Header Component', () => {
     render(<Header lang="en" onToggleLang={onToggleLangMock} />);
     
     // Check main title
-    expect(screen.getByAltText('LegalLK.AI')).toBeInTheDocument();
+    expect(screen.getByAltText('LegalAI.LK')).toBeInTheDocument();
     
     // Check English navigation elements
     expect(screen.getByText('Home')).toBeInTheDocument();
@@ -30,7 +30,7 @@ describe('Header Component', () => {
     render(<Header lang="si" onToggleLang={onToggleLangMock} />);
     
     // Check main title (using Image Alt text since the text is split across spans)
-    expect(screen.getByAltText('LegalLK.AI')).toBeInTheDocument();
+    expect(screen.getByAltText('LegalAI.LK')).toBeInTheDocument();
     
     // Check Sinhala navigation elements
     expect(screen.getByText('මුල් පිටුව')).toBeInTheDocument();

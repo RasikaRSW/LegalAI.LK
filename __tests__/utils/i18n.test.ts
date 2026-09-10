@@ -2,13 +2,13 @@ import { t } from '../../utils/i18n';
 
 describe('i18n util', () => {
   it('should return English translation when lang is "en"', () => {
-    expect(t('en', 'appName')).toBe('LegalLK.AI');
+    expect(t('en', 'appName')).toBe('LegalAI.LK');
     expect(t('en', 'searchButton')).toBe('Search');
     expect(t('en', 'navSearch')).toBe('Legal Doc Search');
   });
 
   it('should return Sinhala translation when lang is "si"', () => {
-    expect(t('si', 'appName')).toBe('LegalLK.AI');
+    expect(t('si', 'appName')).toBe('LegalAI.LK');
     expect(t('si', 'searchButton')).toBe('සොයන්න');
     expect(t('si', 'navSearch')).toBe('නීති ලේඛන සෙවුම');
   });

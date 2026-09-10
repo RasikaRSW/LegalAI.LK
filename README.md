@@ -1,8 +1,8 @@
 <p align="center">
-  <img src="public/legallk-logo.png" alt="LegalLK.AI Logo" width="120" />
+  <img src="public/legallk-logo.png" alt="LegalAI.LK Logo" width="120" />
 </p>
 
-<h1 align="center">LegalLK.AI</h1>
+<h1 align="center">LegalAI.LK</h1>
 
 <p align="center">
   <strong>🇱🇰 Bilingual AI-Powered Sri Lankan Legal Intelligence Platform</strong>
@@ -36,7 +36,7 @@
 
 ## 📢 Current Coverage
 
-> **🚦 Currently, LegalLK.AI's knowledge base covers the Sri Lankan Motor Traffic Act.**
+> **🚦 Currently, LegalAI.LK's knowledge base covers the Sri Lankan Motor Traffic Act.**
 >
 > We are actively expanding our database to include other Sri Lankan legal domains such as Criminal Law, Labour Law, Property Law, Family Law, and more. Stay tuned for updates!
 
@@ -73,8 +73,8 @@ Before you begin, ensure you have the following:
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/<your-username>/LegalLK.git
-cd LegalLK
+git clone https://github.com/<your-username>/LegalAI.LK.git
+cd LegalAI.LK
 ```
 
 ### 2. Install Dependencies
@@ -132,7 +132,7 @@ The app will be available at **[http://localhost:3004](http://localhost:3004)**.
 ## 📁 Project Structure
 
 ```
-LegalLK/
+LegalAI.LK/
 ├── app/
 │   ├── globals.css           # Design system (glassmorphism, gold accents, animations)
 │   ├── layout.tsx            # Root layout with metadata & Inter font
@@ -251,7 +251,7 @@ Contributions are welcome! To contribute:
 
 ## ⚠️ Disclaimer
 
-> **LegalLK.AI is an AI-powered legal information tool. It does not constitute legal advice.**
+> **LegalAI.LK is an AI-powered legal information tool. It does not constitute legal advice.**
 > Always consult a qualified lawyer for legal matters.
 
 ---

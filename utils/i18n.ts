@@ -2,7 +2,7 @@ export type Language = 'en' | 'si';
 
 export const translations = {
   en: {
-    appName: 'LegalLK.AI',
+    appName: 'LegalAI.LK',
     appSubtitle: 'Sri Lankan Legal Intelligence',
     heroDescription: 'Get instant, citation-backed answers to your Sri Lankan legal questions. Powered by AI, grounded in law.',
     searchPlaceholder: 'Ask your legal question here...',
@@ -19,7 +19,7 @@ export const translations = {
     disclaimer: 'This is an AI-powered legal information tool. It does not constitute legal advice. Always consult a qualified lawyer for legal matters.',
   },
   si: {
-    appName: 'LegalLK.AI',
+    appName: 'LegalAI.LK',
     appSubtitle: 'ශ්‍රී ලාංකික නීති බුද්ධිය',
     heroDescription: 'ඔබේ ශ්‍රී ලාංකික නීතිමය ප්‍රශ්නවලට ක්ෂණික, උපුටා දැක්වීම් සහිත පිළිතුරු ලබා ගන්න. AI මගින් බල ගැන්වුණු, නීතියේ පදනම් වූ.',
     searchPlaceholder: 'ඔබේ නීතිමය ප්‍රශ්නය මෙහි අසන්න...',
