@@ -1,6 +1,4 @@
 <p align="center">
-  <img src="public/legallk-logo.png" alt="LegalAI.LK Logo" width="120" />
-</p>
 
 <h1 align="center">LegalAI.LK</h1>
 
@@ -210,3 +208,4 @@ This project is part of an undergraduate research project. Please contact the au
 <p align="center">
   <strong>Powered by AI · Grounded in Sri Lankan Law 🇱🇰</strong>
 </p>
+# DeepSpaceDoc
